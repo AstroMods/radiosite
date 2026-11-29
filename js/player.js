@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
    const STREAM_URL =
-      "https://eu8.fastcast4u.com/proxy/vantixradio/stream";
+      "https://broadcast.vyrixhosting.tech/listen/vantix_radio/radio.mp3";
 
 
    let reconnecting = false;
